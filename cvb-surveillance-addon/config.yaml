@@ -1,5 +1,5 @@
 name: CVB Surveillance
-version: "0.1.0a2"
+version: "0.1.0a3"
 slug: cvb_surveillance
 description: >-
   Privacy-first Frigate event processing with retained MQTT health and
