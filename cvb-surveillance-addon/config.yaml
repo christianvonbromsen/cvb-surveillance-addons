@@ -1,0 +1,27 @@
+name: CVB Surveillance
+version: "0.1.0a1"
+slug: cvb_surveillance
+description: >-
+  Privacy-first Frigate event processing with retained MQTT health and
+  Home Assistant notifications.
+url: https://github.com/christianvonbromsen/cvb-surveillance-addons
+image: ghcr.io/christianvonbromsen/cvb-surveillance-addon-release
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+stage: experimental
+backup: cold
+homeassistant_api: true
+services:
+  - mqtt:need
+options:
+  camera_ids: []
+  notifications_enabled: false
+  notify_target: mobile_app
+schema:
+  camera_ids:
+    - str
+  notifications_enabled: bool
+  notify_target: match(^[a-z0-9_]+$)
