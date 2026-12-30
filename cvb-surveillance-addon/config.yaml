@@ -1,5 +1,5 @@
 name: CVB Surveillance
-version: "0.1.0a3"
+version: "0.1.0a4"
 slug: cvb_surveillance
 description: >-
   Privacy-first Frigate event processing with retained MQTT health and
@@ -21,8 +21,10 @@ options:
   camera_ids: []
   notifications_enabled: false
   notify_target: mobile_app
+  presence_entity: ""
 schema:
   camera_ids:
     - str
   notifications_enabled: bool
   notify_target: match(^[a-z0-9_]+$)
+  presence_entity: match(^$|^person\.[a-z0-9_]+$)
